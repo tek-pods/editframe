@@ -1,0 +1,77 @@
+{
+  "1": {
+    "track": 1,
+    "type": "video",
+    "width": 1920,
+    "height": 1080,
+    "timescale": 24000,
+    "sample_count": 435,
+    "codec": "avc1.4d0029",
+    "duration": 434000,
+    "startTimeOffsetMs": 41.667,
+    "initSegment": {
+      "offset": 0,
+      "size": 808
+    },
+    "segments": [
+      {
+        "cts": 1000,
+        "dts": 0,
+        "duration": 90000,
+        "offset": 808,
+        "size": 9566141
+      },
+      {
+        "cts": 91000,
+        "dts": 90000,
+        "duration": 90000,
+        "offset": 9566949,
+        "size": 12162250
+      },
+      {
+        "cts": 181000,
+        "dts": 180000,
+        "duration": 90000,
+        "offset": 21729199,
+        "size": 11511945
+      },
+      {
+        "cts": 271000,
+        "dts": 270000,
+        "duration": 90000,
+        "offset": 33241144,
+        "size": 12402693
+      },
+      {
+        "cts": 361000,
+        "dts": 360000,
+        "duration": 75000,
+        "offset": 45643837,
+        "size": 9613305
+      }
+    ]
+  },
+  "-1": {
+    "track": -1,
+    "type": "video",
+    "width": 320,
+    "height": 180,
+    "timescale": 12288,
+    "sample_count": 435,
+    "codec": "avc1",
+    "duration": 222720,
+    "initSegment": {
+      "offset": 0,
+      "size": 773
+    },
+    "segments": [
+      {
+        "cts": 0,
+        "dts": 0,
+        "duration": 222720,
+        "offset": 773,
+        "size": 525608
+      }
+    ]
+  }
+}

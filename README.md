@@ -1,0 +1,1 @@
+npx editframe render -o output.mp4

@@ -1,0 +1,258 @@
+{
+  "1": {
+    "track": 1,
+    "type": "audio",
+    "channel_count": 2,
+    "sample_rate": 48000,
+    "sample_size": 0,
+    "sample_count": 6237,
+    "timescale": 48000,
+    "codec": "mp4a",
+    "duration": 6386688,
+    "startTimeOffsetMs": 25.057,
+    "initSegment": {
+      "offset": 0,
+      "size": 692
+    },
+    "segments": [
+      {
+        "cts": 0,
+        "dts": 0,
+        "duration": 192512,
+        "offset": 692,
+        "size": 97438
+      },
+      {
+        "cts": 192512,
+        "dts": 192512,
+        "duration": 192512,
+        "offset": 98130,
+        "size": 100664
+      },
+      {
+        "cts": 385024,
+        "dts": 385024,
+        "duration": 192512,
+        "offset": 198794,
+        "size": 102494
+      },
+      {
+        "cts": 577536,
+        "dts": 577536,
+        "duration": 192512,
+        "offset": 301288,
+        "size": 102155
+      },
+      {
+        "cts": 770048,
+        "dts": 770048,
+        "duration": 192512,
+        "offset": 403443,
+        "size": 99364
+      },
+      {
+        "cts": 962560,
+        "dts": 962560,
+        "duration": 192512,
+        "offset": 502807,
+        "size": 100928
+      },
+      {
+        "cts": 1155072,
+        "dts": 1155072,
+        "duration": 192512,
+        "offset": 603735,
+        "size": 101090
+      },
+      {
+        "cts": 1347584,
+        "dts": 1347584,
+        "duration": 192512,
+        "offset": 704825,
+        "size": 100770
+      },
+      {
+        "cts": 1540096,
+        "dts": 1540096,
+        "duration": 192512,
+        "offset": 805595,
+        "size": 99474
+      },
+      {
+        "cts": 1732608,
+        "dts": 1732608,
+        "duration": 192512,
+        "offset": 905069,
+        "size": 102150
+      },
+      {
+        "cts": 1925120,
+        "dts": 1925120,
+        "duration": 192512,
+        "offset": 1007219,
+        "size": 100300
+      },
+      {
+        "cts": 2117632,
+        "dts": 2117632,
+        "duration": 192512,
+        "offset": 1107519,
+        "size": 101315
+      },
+      {
+        "cts": 2310144,
+        "dts": 2310144,
+        "duration": 192512,
+        "offset": 1208834,
+        "size": 98600
+      },
+      {
+        "cts": 2502656,
+        "dts": 2502656,
+        "duration": 192512,
+        "offset": 1307434,
+        "size": 100029
+      },
+      {
+        "cts": 2695168,
+        "dts": 2695168,
+        "duration": 192512,
+        "offset": 1407463,
+        "size": 99440
+      },
+      {
+        "cts": 2887680,
+        "dts": 2887680,
+        "duration": 192512,
+        "offset": 1506903,
+        "size": 100951
+      },
+      {
+        "cts": 3080192,
+        "dts": 3080192,
+        "duration": 192512,
+        "offset": 1607854,
+        "size": 98624
+      },
+      {
+        "cts": 3272704,
+        "dts": 3272704,
+        "duration": 192512,
+        "offset": 1706478,
+        "size": 100625
+      },
+      {
+        "cts": 3465216,
+        "dts": 3465216,
+        "duration": 192512,
+        "offset": 1807103,
+        "size": 100835
+      },
+      {
+        "cts": 3657728,
+        "dts": 3657728,
+        "duration": 192512,
+        "offset": 1907938,
+        "size": 101096
+      },
+      {
+        "cts": 3850240,
+        "dts": 3850240,
+        "duration": 192512,
+        "offset": 2009034,
+        "size": 98600
+      },
+      {
+        "cts": 4042752,
+        "dts": 4042752,
+        "duration": 192512,
+        "offset": 2107634,
+        "size": 101079
+      },
+      {
+        "cts": 4235264,
+        "dts": 4235264,
+        "duration": 192512,
+        "offset": 2208713,
+        "size": 99288
+      },
+      {
+        "cts": 4427776,
+        "dts": 4427776,
+        "duration": 192512,
+        "offset": 2308001,
+        "size": 100638
+      },
+      {
+        "cts": 4620288,
+        "dts": 4620288,
+        "duration": 192512,
+        "offset": 2408639,
+        "size": 100263
+      },
+      {
+        "cts": 4812800,
+        "dts": 4812800,
+        "duration": 192512,
+        "offset": 2508902,
+        "size": 100764
+      },
+      {
+        "cts": 5005312,
+        "dts": 5005312,
+        "duration": 192512,
+        "offset": 2609666,
+        "size": 99770
+      },
+      {
+        "cts": 5197824,
+        "dts": 5197824,
+        "duration": 192512,
+        "offset": 2709436,
+        "size": 99558
+      },
+      {
+        "cts": 5390336,
+        "dts": 5390336,
+        "duration": 192512,
+        "offset": 2808994,
+        "size": 99814
+      },
+      {
+        "cts": 5582848,
+        "dts": 5582848,
+        "duration": 192512,
+        "offset": 2908808,
+        "size": 100934
+      },
+      {
+        "cts": 5775360,
+        "dts": 5775360,
+        "duration": 192512,
+        "offset": 3009742,
+        "size": 101163
+      },
+      {
+        "cts": 5967872,
+        "dts": 5967872,
+        "duration": 192512,
+        "offset": 3110905,
+        "size": 99816
+      },
+      {
+        "cts": 6160384,
+        "dts": 6160384,
+        "duration": 192512,
+        "offset": 3210721,
+        "size": 98061
+      },
+      {
+        "cts": 6352896,
+        "dts": 6352896,
+        "duration": 33792,
+        "offset": 3308782,
+        "size": 16698
+      }
+    ]
+  }
+}
